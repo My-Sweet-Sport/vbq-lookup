@@ -11,7 +11,7 @@
 
 	const normalize = (code: string) => code.replace(/\s+/g, '').toUpperCase();
 
-	let { data } = $props<{ data: { localization: LocalizationEntry[] } }>();
+	let { data }: { data: { localization: LocalizationEntry[] } } = $props();
 
 	const database = data.localization;
 	const lookupTable = new Map<string, LocalizationEntry>(
